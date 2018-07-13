@@ -102,14 +102,14 @@ EVENTS
 MOBILE+DESKTOP
 -----------------------------
 
-`Name of the event<br/>`
-`When the event will happen<br/>`
-`Event description<br/>`
-`Privacy Setting of the event (if hosted by a group for that group)<br/>`
-`Cost of the event <br/>`
-`Event discussion board<br/>`
-`Host of the event<br/>`
-`Share (to friend)`
+`Name of the event
+When the event will happen
+Event description
+Privacy Setting of the event (if hosted by a group for that group)
+Cost of the event 
+Event discussion board
+Host of the event
+Share (to friend)`
 
 
 
