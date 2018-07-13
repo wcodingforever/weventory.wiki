@@ -84,6 +84,7 @@ GROUP
 MOBILE+DESKTOP
 -----------------------------
 `Display the date when the group was created.
+Picture of the group that can be enlarged when clicked on(maybe we can swipe through these pictures as well(if more than one))
 Tags that the group identifies itself with.
 Group bio
 "Leader" of the group
@@ -97,7 +98,6 @@ Share (to friend)`
 ----------------------------------------------------------------------------------
 EVENTS
 ----------------------------------------------------------------------------------
-
 -----------------------------
 MOBILE+DESKTOP
 -----------------------------
@@ -110,6 +110,7 @@ Cost of the event
 Event discussion board
 Host of the event
 Share (to friend)`
+
 
 
 
