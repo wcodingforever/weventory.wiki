@@ -3,7 +3,7 @@ HOMEPAGE
 ----------------------------------------------------------------------------------
 MOBILE+DESKTOP
 -----------------------------
-`Header
+Header
 	Search Bar
 	by date, distance, name  
 	In addition to Danielle's idea for displaying groups: pics for groups can be enlarged when clicked on (maybe modal?)
@@ -12,7 +12,7 @@ MOBILE+DESKTOP
         2)Popular in the near proximity
 	If events are paid, it should list the price or display "free"(maybe in green) 
 Options to display Groups or Events
-If not logged in, display groups or events in the person's proximity or just popular events(globally or nationally if location is not available)`
+If not logged in, display groups or events in the person's proximity or just popular events(globally or nationally if location is not available)
 
 -----------------------------
 MOBILE ONLY
@@ -90,10 +90,13 @@ Group bio<br/>
 Group's "leader"<br/>
 Group's higher officers(if there are rankings)<br/>
 If part of that group, a list of that group's members--> a drop down of their names <br/>
+   If leader of the group, in the drop down list of the members, have the option of banning that person<br/>
+If part of the group, leave group button<br/>
 Events that the group is affiliated with-->hosting, attending, etc<br/>
 Group discussion board button<br/>
 Report button<br/>
 Share button<br/>
+Invite button<br/>
 
 ----------------------------------------------------------------------------------
 EVENTS
@@ -101,7 +104,6 @@ EVENTS
 -----------------------------
 MOBILE+DESKTOP
 -----------------------------
-
 Name of the event<br/>
 When the event will happen<br/>
 Event description<br/>
@@ -110,7 +112,7 @@ Cost of the event <br/>
 Event discussion board<br/>
 Host of the event<br/>
 Share (to friend)<br/>
-
-
-
-
+Invite button<br/>
+Report button<br/>
+If host of the event, edit button<br/>
+If already attending event, unattend button <br/>
