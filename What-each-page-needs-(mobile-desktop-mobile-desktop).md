@@ -33,12 +33,12 @@ MOBILE+DESKTOP
 	REQUIRED) ID, PW, email,b-day, first and last name (marked with *)
 	OPTIONAL) pic, description, interest(max of 5)
 -----------------------------
-MOBILE
+MOBILE ONLY
 -----------------------------
 	Multiple pages each handles different name
 		if required inputs are not entered, next button is greyed out
 -----------------------------
-DESKTOP
+DESKTOP ONLY
 -----------------------------
 	Single Page
 	Boxes have description of required info on the top
@@ -54,12 +54,12 @@ MOBILE+DESKTOP
 	Chat boxes should display name, time stamp, last dialogue (up to certain characters and then ...) picture, if the message was read or not, # of unread messages
 	Leave chat room option
 -----------------------------
-MOBILE
+MOBILE ONLY
 -----------------------------
 	2 Pages-1)list of all convos, start new convo (maybe use the same type of button from create new group or event
 		2)chat room dialogue, leave chat room option
 -----------------------------
-DESKTOP
+DESKTOP ONLY
 -----------------------------
 	Hove over chatroom displays leave option
 
