@@ -83,17 +83,17 @@ GROUP
 -----------------------------
 MOBILE+DESKTOP
 -----------------------------
-`Display the date when the group was created.
-Picture of the group that can be enlarged when clicked on(maybe we can swipe through these pictures as well(if more than one))
-Tags that the group identifies itself with.
-Group bio
-"Leader" of the group
-(opt) Higher officers of the group
-(if part of that group) Drop down of members of that group--> will be able to visit individual's profile pages when clicked on
-Events that the group is hosting or is affiliated with or is attending
-Group discussion board
-Report Button
-Share (to friend)`
+Display the date when the group was created <br/>
+Picture of the group that can be enlarged when clicked on(maybe we can swipe through them if there is more than one picture)<br/>
+Group's tags<br/>
+Group bio<br/>
+Group's "leader"<br/>
+Group's higher officers(if there are rankings)<br/>
+If part of that group, a list of that group's members--> a drop down of their names <br/>
+Events that the group is affiliated with-->hosting, attending, etc<br/>
+Group discussion board button<br/>
+Report button<br/>
+Share button<br/>
 
 ----------------------------------------------------------------------------------
 EVENTS
@@ -102,14 +102,14 @@ EVENTS
 MOBILE+DESKTOP
 -----------------------------
 
-`Name of the event
-When the event will happen
-Event description
-Privacy Setting of the event (if hosted by a group for that group)
-Cost of the event 
-Event discussion board
-Host of the event
-Share (to friend)`
+Name of the event<br/>
+When the event will happen<br/>
+Event description<br/>
+Privacy Setting of the event (if hosted by a group for that group)<br/>
+Cost of the event <br/>
+Event discussion board<br/>
+Host of the event<br/>
+Share (to friend)<br/>
 
 
 
