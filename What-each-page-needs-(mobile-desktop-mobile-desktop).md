@@ -3,14 +3,16 @@ HOMEPAGE
 ----------------------------------------------------------------------------------
 MOBILE+DESKTOP
 -----------------------------
-Header
-	Search Bar<br/>
-	by date, distance, name  <br/>
+`Header
+	Search Bar
+	by date, distance, name  
 	In addition to Danielle's idea for displaying groups: pics for groups can be enlarged when clicked on (maybe modal?)
-	Groups and events should have two sections for each.<br/> 1)By Suggested <br/> 2)Popular in the near proximity
+	Groups and events should have two sections for each. 
+        1)By Suggested 
+        2)Popular in the near proximity
 	If events are paid, it should list the price or display "free"(maybe in green) 
 Options to display Groups or Events
-If not logged in, display groups or events in the person's proximity or just popular events(globally or nationally if location is not available)
+If not logged in, display groups or events in the person's proximity or just popular events(globally or nationally if location is not available)`
 
 -----------------------------
 MOBILE ONLY
@@ -81,16 +83,16 @@ GROUP
 -----------------------------
 MOBILE+DESKTOP
 -----------------------------
-Display the date when the group was created.<br/>
-Tags that the group identifies itself with.<br/>
-Group bio<br/>
-"Leader" of the group<br/>
-(opt) Higher officers of the group<br/>
-(if part of that group) Drop down of members of that group--> will be able to visit individual's profile pages when clicked on<br/>
-Events that the group is hosting or is affiliated with or is attending<br/>
-Group discussion board<br/>
-Report Button<br/>
-Share (to friend)
+`Display the date when the group was created.
+Tags that the group identifies itself with.
+Group bio
+"Leader" of the group
+(opt) Higher officers of the group
+(if part of that group) Drop down of members of that group--> will be able to visit individual's profile pages when clicked on
+Events that the group is hosting or is affiliated with or is attending
+Group discussion board
+Report Button
+Share (to friend)`
 
 ----------------------------------------------------------------------------------
 EVENTS
@@ -100,14 +102,14 @@ EVENTS
 MOBILE+DESKTOP
 -----------------------------
 
-Name of the event<br/>
-When the event will happen<br/>
-Event description<br/>
-Privacy Setting of the event (if hosted by a group for that group)<br/>
-Cost of the event <br/>
-Event discussion board<br/>
-Host of the event<br/>
-Share (to friend)
+`Name of the event<br/>`
+`When the event will happen<br/>`
+`Event description<br/>`
+`Privacy Setting of the event (if hosted by a group for that group)<br/>`
+`Cost of the event <br/>`
+`Event discussion board<br/>`
+`Host of the event<br/>`
+`Share (to friend)`
 
 
 
