@@ -13,6 +13,7 @@ Header<br/>
 	If events are paid, it should list the price or display "free"(maybe in green) <br/>
 Options to display Groups or Events<br/>
 If not logged in, display groups or events in the person's proximity or just popular events(globally or nationally if location is not available)<br/>
+
 -----------------------------
 MOBILE ONLY
 -----------------------------
