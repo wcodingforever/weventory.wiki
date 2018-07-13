@@ -8,7 +8,7 @@ Header<br/>
 	by date, distance, name  <br/>
 	In addition to Danielle's idea for displaying groups: pics for groups can be enlarged when clicked on (maybe modal?)<br/>
 	Groups and events should have two sections for each. <br/>
-> 1)By Suggested 
+> 1)By Suggested <br/>
 > 2)Popular in the near proximity 
 <br/>
 	If events are paid, it should list the price or display "free"(maybe in green) <br/>
