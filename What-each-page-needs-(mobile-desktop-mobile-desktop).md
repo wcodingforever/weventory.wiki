@@ -1,5 +1,6 @@
 HOMEPAGE
 ----------------------------------------------------------------------------------
+
 -----------------------------
 MOBILE+DESKTOP
 -----------------------------
@@ -7,7 +8,9 @@ Header
 	Search Bar
 		by date, distance, name 
 	In addition to Danielle's idea for displaying groups: pics for groups can be enlarged when clicked on (maybe modal?)
-	Groups and events should have two sections for each. 1)By Suggested 2)Popular in the near proximity
+	Groups and events should have two sections for each. 
+1. By suggested 
+2. Popular in the near proximity
 	If events are paid, it should list the price or display "free"(maybe in green) 
 
 -----------------------------
