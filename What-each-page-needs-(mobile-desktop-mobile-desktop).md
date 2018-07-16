@@ -77,7 +77,7 @@ MOBILE+DESKTOP
 	Picture, Name,b-day, bio
 		other people's profile displays events/groups that are public
 		if own, displays all events/groups
-	Report Button
+	(Report Button)
 ----------------------------------------------------------------------------------
 GROUP
 ----------------------------------------------------------------------------------
@@ -95,9 +95,9 @@ If part of that group, a list of that group's members--> a drop down of their na
 If part of the group, leave group button<br/>
 Events that the group is affiliated with-->hosting, attending, etc<br/>
 Group discussion board button<br/>
-Report button<br/>
-Share button<br/>
-Invite button<br/>
+(Report button) <br/>
+(Share button) <br/>
+(Invite button) <br/>
 
 ----------------------------------------------------------------------------------
 EVENTS
@@ -112,8 +112,8 @@ Privacy Setting of the event (if hosted by a group for that group)<br/>
 Cost of the event <br/>
 Event discussion board<br/>
 Host of the event<br/>
-Share (to friend)<br/>
-Invite button<br/>
-Report button<br/>
+(Share (to friend)) <br/>
+(Invite button) <br/>
+(Report button) <br/>
 If host of the event, edit button<br/>
 If already attending event, unattend button <br/>
