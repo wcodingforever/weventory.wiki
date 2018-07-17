@@ -54,10 +54,10 @@ MESSAGES
 -----------------------------
 MOBILE+DESKTOP
 -----------------------------
-	Start new chat button
+	(Start new chat button)
 		if a chat with that button already exists, it takes to that chat room
 	Chat boxes should display name, time stamp, last dialogue (up to certain characters and then ...) picture, if the message was read or not, # of unread messages
-	Leave chat room option
+	(Leave chat room) option
 -----------------------------
 MOBILE
 -----------------------------
@@ -89,12 +89,12 @@ Picture of the group that can be enlarged when clicked on(maybe we can swipe thr
 Group's tags<br/>
 Group bio<br/>
 Group's "leader"<br/>
-Group's higher officers(if there are rankings)<br/>
+Group's higher officers[if there are rankings]<br/>
 If part of that group, a list of that group's members--> a drop down of their names <br/>
-   If leader of the group, in the drop down list of the members, have the option of banning that person<br/>
-If part of the group, leave group button<br/>
+   If leader of the group, in the drop down list of the members, have the option of banning that person + (edit button)<br/>
+If part of the group, (leave group button) <br/>
 Events that the group is affiliated with-->hosting, attending, etc<br/>
-Group discussion board button<br/>
+Group discussion board (discussion board button) <br/>
 (Report button) <br/>
 (Share button) <br/>
 (Invite button) <br/>
@@ -108,12 +108,12 @@ MOBILE+DESKTOP
 Name of the event<br/>
 When the event will happen<br/>
 Event description<br/>
-Privacy Setting of the event (if hosted by a group for that group)<br/>
+Privacy Setting of the event [if hosted by a group for that group]<br/>
 Cost of the event <br/>
 Event discussion board<br/>
 Host of the event<br/>
 (Share (to friend)) <br/>
 (Invite button) <br/>
 (Report button) <br/>
-If host of the event, edit button<br/>
-If already attending event, unattend button <br/>
+If host of the event, (edit button)<br/>
+If already attending event, (unattend button) <br/>
